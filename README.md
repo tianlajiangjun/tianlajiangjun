@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I’m currently learning soft simulation on computer graphics.
 <!--
 **tianlajiangjun/tianlajiangjun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
